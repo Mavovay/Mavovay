@@ -1,1 +1,1 @@
-![Profile card](assets/card.png)
+![Profile card](assets/card.jng)
